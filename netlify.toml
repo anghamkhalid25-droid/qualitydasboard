@@ -1,0 +1,10 @@
+# Netlify configuration — build settings + SPA routing
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# All routes fall back to index.html so React Router handles deep links
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
